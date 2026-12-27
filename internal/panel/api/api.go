@@ -449,6 +449,7 @@ func New(d Deps) (http.Handler, huma.API, error) {
 	h.registerPools()
 	h.registerPackages()
 	h.registerAudit()
+	h.registerDataTransfer()
 	h.registerSupport()
 	h.registerHostOps()
 	h.registerTerminal(mux)
