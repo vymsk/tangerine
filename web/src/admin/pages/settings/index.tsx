@@ -15,6 +15,7 @@ import { AutoCard, LanguageCard, NodeModeCard, ServiceCard, UpdatesCard } from "
 import { ServerCheckCard } from "../node-check";
 import { CustomFieldsCard } from "../custom-fields";
 import { GoalsCard } from "./goals";
+import { DataTransferCard } from "./data-transfer";
 import { ImportCard, LegacyLinksCard } from "./import";
 import { ROUTING_PARTS, RoutingSection, type RoutingPart } from "./routing";
 import { AccessCard, ApiCard, CertificateCard, LoginCard, SessionsCard } from "./security";
@@ -165,6 +166,7 @@ export function SettingsPage() {
                 </>
               ) : (
                 <>
+                  {operator ? null : <DataTransferCard />}
                   <ImportCard />
                   <LegacyLinksCard />
                 </>
